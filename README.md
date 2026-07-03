@@ -1,16 +1,38 @@
-# React + Vite
+(https://solar-quo.vercel.app/)
+### What is SolarQuote?
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**SolarQuote** is an intelligent digital calculator that takes the guesswork out of switching to solar power. It replaces long, confusing manual consultations with instant, highly accurate blueprints.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### What it Actually Does for You
 
-## React Compiler
+The system completely automates two main things:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+#### 1. Figures Out Your Hardware (The Engineering Part)
 
-## Expanding the Oxlint configuration
+You tell the app what appliances you have, and the system instantly designs the perfect setup:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+* **Solar Panels:** It checks how much sun your city gets and calculates exactly how many panels you need to run your home or office.
+* **Inverter:** It calculates the maximum energy your electronics could pull at the exact same moment, then builds in a safety buffer so your power never trips when a heavy appliance (like an AC) kicks on.
+* **Batteries:** For overnight power, it figures out the ideal battery storage capacity without draining the batteries so low that they degrade or get damaged.
+
+#### 2. Figures Out Your Savings (The Money Part)
+
+The system checks current market prices for equipment and tells you if solar is a good investment:
+
+* **The Price Tag:** It tells you the total cost for everything—panels, batteries, wires, and installation labor.
+* **The Break-Even Point:** It calculates exactly how many months or years of zero electricity bills it will take to completely win back the money you spent upfront.
+* **Long-Term Wealth:** It projects your savings 25 years into the future, showing you how much money you’ll keep in your pocket as grid power and generator fuel prices keep rising.
+
+---
+
+### How It Works (In 3 Simple Steps)
+
+```
+[ Step 1: Input ]  ──>  [ Step 2: Calculate ]  ──>  [ Step 3: Output ]
+ You type in your         The system runs pure        You get a clear recipe
+ location & what          math behind the             of what to buy and 
+ appliances you run.      scenes instantly.           how much you will save.
+
+```
